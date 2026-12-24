@@ -24,7 +24,7 @@ class WebLayerTests {
     void homePageListsCourses() throws Exception {
         mockMvc.perform(get("/"))
                 .andExpect(status().isOk())
-                .andExpect(content().string(containsString("Internship registration Portal")))
+                .andExpect(content().string(containsString("Course Registration Portal")))
                 .andExpect(content().string(containsString("DevSecOps Foundations")));
     }
 
